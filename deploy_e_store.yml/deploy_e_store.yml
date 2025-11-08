@@ -1,0 +1,5 @@
+- name: Deploy E-Store App on Kubernetes
+  hosts: localhost
+  tasks:
+    - name: Apply Kubernetes deployment
+      command: kubectl apply -f k8s-deploy.yaml
